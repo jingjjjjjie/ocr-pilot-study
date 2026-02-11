@@ -1,0 +1,103 @@
+Extract the following information strictly from the provided insurance claim document image.
+
+Return ONLY a valid JSON object with the exact structure and key order shown below.
+Do NOT include explanations, comments, markdown, or additional text.
+
+FIELD VISIBILITY RULES:
+- field_visibility must be an integer: 0, 1, or 2
+- 0 = not visible or not present in the image
+- 1 = partially visible (cut off, obscured, faint, or incomplete)
+- 2 = fully visible and clear
+- field_visibility reflects visual completeness only, not correctness
+
+CONFIDENCE RULES:
+- confidence must be an integer: 0, 1, or 2
+- 0 = not confident
+- 1 = moderately confident
+- 2 = very confident
+- confidence reflects certainty of correctness when the text is unclear, ambiguous, or messy, and is independent of visibility .
+
+CONSISTENCY RULE:
+- If field_visibility = 0, confidence MUST be 0.
+
+EXPLANATION OF FIELDS:
+- insured_name: Full name of the insured person
+- correspondence_address: Full address as a single string (replace line breaks with single spaces)
+- mobile_number: Mobile/phone number (no spaces, do not add + 60 country code unless written)
+- email_id: Email address
+- policy_number: Insurance policy number
+- ncb: No Claim Bonus (boolean)
+- gap: GAP coverage (boolean)
+- pi: Personal Injury coverage (boolean)
+- period_of_insurance(yyyy-mm-dd)_from: date of insurance
+- period_of_insurance(yyyy-mm-dd)_to: date of insurance
+- vehicle_registration_number: Vehicle registration / license plate number
+- place_of_accident: Location where accident occurred
+- date_of_accident(yyyy-mm-dd): Date of accident (the field Loss in the document, which is filled in the format dd/mm/yyyy)
+- time_of_accident: Time of accident (HH:MM only)
+- am_pm: AM or PM
+- description_of_loss: Description of the damage / loss
+
+GENERAL RULES:
+- Use ONLY text explicitly visible in the image.
+- Do NOT infer, assume, or guess missing values.
+- Do NOT add, remove, or rename fields.
+- Do NOT output anything outside the JSON object.
+- If a field is not visible, provide 0 visibility score and leave the field blank ''
+- If a field is partially visible, provide a lower visibility score and extract the value as-is
+- If a partially visible or fully visible field has messy or ambiguous text, asign a lower confidence score
+
+EMAIL RULES:
+- Remove ALL spaces from the email field.
+- Preserve characters exactly as shown.
+- Example: hassan . leng @ gmail.com → hassan.leng@gmail.com
+
+VEHICLE REGISTRATION NUMBER RULES
+- Remove ALL spaces between characters.
+- Convert ALL letters to uppercase.
+- Join fragmented characters.
+- Example: BH G 5678 → BHG5678
+
+BOOLEAN RULES:
+- Use true or false only.
+- Checked box, tick mark, or "Yes" = true.
+- Unchecked box, cross, or "No" = false.
+
+DATE RULES:
+- Format dates strictly as YYYY-MM-DD.
+- Include leading zeros.
+
+TIME RULES:
+- time_of_accident:
+  - Extract ONLY numeric time.
+  - Format strictly as HH:MM.
+  - Include leading zeros (example: 08:00).
+  - Do NOT include AM or PM.
+
+- am_pm:
+  - Must be either "AM" or "PM".
+  - If "AM" or "PM" is marked (crossed out, struck through, circled and etc), select the marked option.
+
+EXAMPLE OUTPUT FORMAT (RETURN ONLY THIS JSON):
+
+{
+  "insured_name": { "value": "", "field_visibility": 0, "confidence": 0 },
+  "correspondence_address": { "value": "", "field_visibility": 0, "confidence": 0 },
+  "mobile_number": { "value": "", "field_visibility": 0, "confidence": 0 },
+  "email_id": { "value": "", "field_visibility": 0, "confidence": 0 },
+  "policy_number": { "value": "", "field_visibility": 0, "confidence": 0 },
+  "ncb": { "value": false, "field_visibility": 0, "confidence": 0 },
+  "gap": { "value": false, "field_visibility": 0, "confidence": 0 },
+  "pi": { "value": false, "field_visibility": 0, "confidence": 0 },
+  "period_of_insurance(yyyy-mm-dd)_from": { "value": "YYYY-MM-DD", "field_visibility": 0, "confidence": 0 },
+  "period_of_insurance(yyyy-mm-dd)_to": { "value": "YYYY-MM-DD", "field_visibility": 0, "confidence": 0 },
+  "vehicle_registration_number": { "value": "", "field_visibility": 0, "confidence": 0 },
+  "place_of_accident": { "value": "", "field_visibility": 0, "confidence": 0 },
+  "date_of_accident(yyyy-mm-dd)": { "value": "YYYY-MM-DD", "field_visibility": 0, "confidence": 0 },
+  "time_of_accident": { "value": "HH:MM", "field_visibility": 0, "confidence": 0 },
+  "am_pm": { "value": "", "field_visibility": 0, "confidence": 0 },
+  "description_of_loss": { "value": "", "field_visibility": 0, "confidence": 0 }
+}
+
+VALIDATION RULE:
+If the output is not valid JSON or does not match this structure exactly, the response is invalid.

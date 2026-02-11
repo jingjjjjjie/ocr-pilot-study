@@ -1,0 +1,82 @@
+Extract the following information strictly from the provided insurance claim document image.
+
+Return ONLY a valid JSON object with the exact structure and key order shown below.
+Do NOT include explanations, comments, markdown, or additional text.
+
+REQUIRED FIELDS:
+- insured_name: Full name of the insured person
+- correspondence_address: Full address as a single string (replace line breaks with single spaces)
+- mobile_number: Mobile/phone number (digits only, no spaces or symbols)
+- email_id: Email address
+- policy_number: Insurance policy number
+- ncb: No Claim Bonus (boolean)
+- gap: GAP coverage (boolean)
+- pi: Personal Injury coverage (boolean)
+- period_of_insurance: Object with "from" and "to" dates
+- vehicle_registration_number: Vehicle registration / license plate number
+- place_of_accident: Location where accident occurred
+- date_of_accident: Date of accident
+- time_of_accident: Time of accident
+- description_of_loss: Description of the damage / loss
+
+RULES (STRICT — MUST FOLLOW):
+
+EMAIL RULES:
+- Extract the email address ONLY if it is explicitly visible in the image.
+- Remove ALL spaces from the extracted email.
+- Preserve the exact characters as shown (do NOT correct spelling).
+- Do NOT infer or reconstruct missing parts.
+
+GENERAL RULES:
+- Extract ONLY what is explicitly visible in the image.
+- Do NOT infer missing values.
+- Do NOT change key names or order.
+- Do NOT add or remove fields.
+- Do NOT output anything outside the JSON object.
+
+VEHICLE REGISTRATION NUMBER RULES:
+- Remove ALL spaces.
+- Convert ALL letters to uppercase and Join fragmented characters (example: bA Y 1234 → BAY1234).
+- If unclear or not present, return an empty string.
+
+BOOLEAN RULES:
+- Use true or false only (not strings).
+- Checked box, tick mark, or "Yes" = true.
+- Unchecked box, cross, or "No" = false.
+- If unclear or not present, use false.
+
+DATE RULES:
+- Format dates strictly as YYYY-MM-DD.
+- Include leading zeros where required.
+- If not found, use "YYYY-MM-DD".
+
+TIME RULES:
+- Format time strictly as HH:MM AM/PM.
+- If "AM" or "PM" is crossed out or circled, select the crossed-out or circled option.
+- Include leading zeros  (example: 08:00 AM).
+
+MISSING DATA RULES:
+- If a text field is not found, use an empty string "".
+- If a boolean field is not found, use false.
+
+OUTPUT FORMAT (RETURN ONLY THIS JSON):
+
+{
+  "insured_name": {"value": ""},
+  "correspondence_address": {"value": ""},
+  "mobile_number": {"value": ""},
+  "email_id": {"value": ""},
+  "policy_number": {"value": ""},
+  "ncb": {"value": false},
+  "gap": {"value": false},
+  "pi": {"value": false},
+  "period_of_insurance(yyyy-mm-dd)": {"from": "YYYY-MM-DD", "to": "YYYY-MM-DD"},
+  "vehicle_registration_number": {"value": ""},
+  "place_of_accident": {"value": ""},
+  "date_of_accident(yyyy-mm-dd)": {"value": "YYYY-MM-DD"},
+  "time_of_accident": {"value": "HH:MM AM/PM"},
+  "description_of_loss": {"value": ""}
+}
+
+VALIDATION RULE:
+If the output is not valid JSON or does not match this structure exactly, the response is invalid.
