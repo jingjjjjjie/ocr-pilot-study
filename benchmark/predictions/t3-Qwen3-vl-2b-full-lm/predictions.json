@@ -1,0 +1,2782 @@
+[
+  {
+    "annotation_id": "1",
+    "prediction": {
+      "insured_name": {
+        "value": "Ahmad Firdaus Bin Ali"
+      },
+      "correspondence_address": {
+        "value": "No 12, Solar Amang 50450 Kuala Lumpur"
+      },
+      "mobile_number": {
+        "value": "0123456789"
+      },
+      "email_id": {
+        "value": "faridays.ali@gmail.com"
+      },
+      "policy_number": {
+        "value": "MY/NIC/00001"
+      },
+      "ncb": {
+        "value": true
+      },
+      "gap": {
+        "value": true
+      },
+      "pi": {
+        "value": true
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "value": "2024-01-01"
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "value": "2025-01-01"
+      },
+      "vehicle_registration_number": {
+        "value": "WXY1234"
+      },
+      "place_of_accident": {
+        "value": "Jalan Tun Razak"
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "value": "12/05/2024"
+      },
+      "time_of_accident": {
+        "value": "08:15"
+      },
+      "am_pm": {
+        "value": "AM"
+      },
+      "description_of_loss": {
+        "value": "Rear bumper dented after minor collision"
+      }
+    },
+    "comparison": {
+      "insured_name": {
+        "gt": "Ahmad Firdaus Bin Ali",
+        "pred": "Ahmad Firdaus Bin Ali",
+        "cer": 0.0
+      },
+      "correspondence_address": {
+        "gt": "No 12, Jalan Ampang 50450 Kuala Lumpur",
+        "pred": "No 12, Solar Amang 50450 Kuala Lumpur",
+        "cer": 10.53
+      },
+      "mobile_number": {
+        "gt": "0123456789",
+        "pred": "0123456789",
+        "cer": 0.0
+      },
+      "email_id": {
+        "gt": "firdaus.ali@gmail.com",
+        "pred": "faridays.ali@gmail.com",
+        "cer": 14.29
+      },
+      "policy_number": {
+        "gt": "MY/NIC/00001",
+        "pred": "MY/NIC/00001",
+        "cer": 0.0
+      },
+      "ncb": {
+        "gt": true,
+        "pred": true,
+        "accuracy": 1
+      },
+      "gap": {
+        "gt": false,
+        "pred": true,
+        "accuracy": 0
+      },
+      "pi": {
+        "gt": true,
+        "pred": true,
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "gt": "2024-01-01",
+        "pred": "2024-01-01",
+        "cer": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "gt": "2025-01-01",
+        "pred": "2025-01-01",
+        "cer": 0.0
+      },
+      "vehicle_registration_number": {
+        "gt": "WXY1234",
+        "pred": "WXY1234",
+        "cer": 0.0
+      },
+      "place_of_accident": {
+        "gt": "Jalan Tun Razak",
+        "pred": "Jalan Tun Razak",
+        "cer": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "gt": "2024-05-12",
+        "pred": "12/05/2024",
+        "cer": 80.0
+      },
+      "time_of_accident": {
+        "gt": "08:15",
+        "pred": "08:15",
+        "cer": 0.0
+      },
+      "am_pm": {
+        "gt": "AM",
+        "pred": "AM",
+        "accuracy": 1
+      },
+      "description_of_loss": {
+        "gt": "Rear bumper dented after minor collision",
+        "pred": "Rear bumper dented after minor collision",
+        "cer": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 7.54,
+      "classification_accuracy": 0.75
+    }
+  },
+  {
+    "annotation_id": "2",
+    "prediction": {
+      "insured_name": {
+        "value": "Nur Aisyah Binti Hassan"
+      },
+      "correspondence_address": {
+        "value": "23 Jalan Seta 40170 Shah Alam"
+      },
+      "mobile_number": {
+        "value": "0137878990"
+      },
+      "email_id": {
+        "value": "aisyah.hassan@yaho.com"
+      },
+      "policy_number": {
+        "value": "MY/NIC/000002"
+      },
+      "ncb": {
+        "value": false
+      },
+      "gap": {
+        "value": false
+      },
+      "pi": {
+        "value": false
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "value": "2023-11-01"
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "value": "2024-11-01"
+      },
+      "vehicle_registration_number": {
+        "value": "BHG5678"
+      },
+      "place_of_accident": {
+        "value": "Federal Highway"
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "value": "2024-02-04"
+      },
+      "time_of_accident": {
+        "value": "02:45"
+      },
+      "am_pm": {
+        "value": "AM"
+      },
+      "description_of_loss": {
+        "value": "Left door scratched by passing vehicle"
+      }
+    },
+    "comparison": {
+      "insured_name": {
+        "gt": "Nur Aisyah Binti Hassan",
+        "pred": "Nur Aisyah Binti Hassan",
+        "cer": 0.0
+      },
+      "correspondence_address": {
+        "gt": "23 Jalan Setia 40170 Shah Alam",
+        "pred": "23 Jalan Seta 40170 Shah Alam",
+        "cer": 3.33
+      },
+      "mobile_number": {
+        "gt": "0137788990",
+        "pred": "0137878990",
+        "cer": 20.0
+      },
+      "email_id": {
+        "gt": "aisyah.hassan@yahoo.com",
+        "pred": "aisyah.hassan@yaho.com",
+        "cer": 4.35
+      },
+      "policy_number": {
+        "gt": "MY/NIC/000002",
+        "pred": "MY/NIC/000002",
+        "cer": 0.0
+      },
+      "ncb": {
+        "gt": false,
+        "pred": false,
+        "accuracy": 1
+      },
+      "gap": {
+        "gt": true,
+        "pred": false,
+        "accuracy": 0
+      },
+      "pi": {
+        "gt": true,
+        "pred": false,
+        "accuracy": 0
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "gt": "2023-11-01",
+        "pred": "2023-11-01",
+        "cer": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "gt": "2024-11-01",
+        "pred": "2024-11-01",
+        "cer": 0.0
+      },
+      "vehicle_registration_number": {
+        "gt": "BHG5678",
+        "pred": "BHG5678",
+        "cer": 0.0
+      },
+      "place_of_accident": {
+        "gt": "Federal Highway",
+        "pred": "Federal Highway",
+        "cer": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "gt": "2024-03-20",
+        "pred": "2024-02-04",
+        "cer": 30.0
+      },
+      "time_of_accident": {
+        "gt": "06:45",
+        "pred": "02:45",
+        "cer": 20.0
+      },
+      "am_pm": {
+        "gt": "PM",
+        "pred": "AM",
+        "accuracy": 0
+      },
+      "description_of_loss": {
+        "gt": "Left door scratched by passing vehicle",
+        "pred": "Left door scratched by passing vehicle",
+        "cer": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 4.12,
+      "classification_accuracy": 0.25
+    }
+  },
+  {
+    "annotation_id": "3",
+    "prediction": {
+      "insured_name": {
+        "value": "Muhammad Aiman Zaki"
+      },
+      "correspondence_address": {
+        "value": "15 Jalan Merdeka 80000 Johor Bahru"
+      },
+      "mobile_number": {
+        "value": "0145566778"
+      },
+      "email_id": {
+        "value": "aiman-zaki@hotmail.com"
+      },
+      "policy_number": {
+        "value": "MY/NIC/00003"
+      },
+      "ncb": {
+        "value": true
+      },
+      "gap": {
+        "value": false
+      },
+      "pi": {
+        "value": false
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "value": "2024-02-15"
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "value": "2025-02-15"
+      },
+      "vehicle_registration_number": {
+        "value": "JQA8899D"
+      },
+      "place_of_accident": {
+        "value": "Skudai Highway"
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "value": "07/01/2024"
+      },
+      "time_of_accident": {
+        "value": "10:30"
+      },
+      "am_pm": {
+        "value": "AM"
+      },
+      "description_of_loss": {
+        "value": "Front headlight cracked after hitting debris"
+      }
+    },
+    "comparison": {
+      "insured_name": {
+        "gt": "Muhammad Aiman Zaki",
+        "pred": "Muhammad Aiman Zaki",
+        "cer": 0.0
+      },
+      "correspondence_address": {
+        "gt": "15 Jalan Merdeka 80000 Johor Bahru",
+        "pred": "15 Jalan Merdeka 80000 Johor Bahru",
+        "cer": 0.0
+      },
+      "mobile_number": {
+        "gt": "0145566778",
+        "pred": "0145566778",
+        "cer": 0.0
+      },
+      "email_id": {
+        "gt": "aiman.zaki@hotmail.com",
+        "pred": "aiman-zaki@hotmail.com",
+        "cer": 4.55
+      },
+      "policy_number": {
+        "gt": "MY/NIC/000003",
+        "pred": "MY/NIC/00003",
+        "cer": 7.69
+      },
+      "ncb": {
+        "gt": true,
+        "pred": true,
+        "accuracy": 1
+      },
+      "gap": {
+        "gt": false,
+        "pred": false,
+        "accuracy": 1
+      },
+      "pi": {
+        "gt": false,
+        "pred": false,
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "gt": "2024-02-15",
+        "pred": "2024-02-15",
+        "cer": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "gt": "2025-02-15",
+        "pred": "2025-02-15",
+        "cer": 0.0
+      },
+      "vehicle_registration_number": {
+        "gt": "JQA8899D",
+        "pred": "JQA8899D",
+        "cer": 0.0
+      },
+      "place_of_accident": {
+        "gt": "Skudai Highway",
+        "pred": "Skudai Highway",
+        "cer": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "gt": "2024-07-01",
+        "pred": "07/01/2024",
+        "cer": 90.0
+      },
+      "time_of_accident": {
+        "gt": "10:30",
+        "pred": "10:30",
+        "cer": 0.0
+      },
+      "am_pm": {
+        "gt": "AM",
+        "pred": "AM",
+        "accuracy": 1
+      },
+      "description_of_loss": {
+        "gt": "Front headlight cracked after hitting debris",
+        "pred": "Front headlight cracked after hitting debris",
+        "cer": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 5.53,
+      "classification_accuracy": 1.0
+    }
+  },
+  {
+    "annotation_id": "4",
+    "prediction": {
+      "insured_name": {
+        "value": "Siti Nur Amalina"
+      },
+      "correspondence_address": {
+        "value": "8 Jalan Bayan 11900 Bayan Lepas, Panang"
+      },
+      "mobile_number": {
+        "value": "0169988776"
+      },
+      "email_id": {
+        "value": "amalina@gmail.com"
+      },
+      "policy_number": {
+        "value": "MY/NIC/00004"
+      },
+      "ncb": {
+        "value": true
+      },
+      "gap": {
+        "value": true
+      },
+      "pi": {
+        "value": true
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "value": "2024-04-01"
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "value": "2025-04-01"
+      },
+      "vehicle_registration_number": {
+        "value": "PND3344"
+      },
+      "place_of_accident": {
+        "value": "Queensbay"
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "value": "06/06/2024"
+      },
+      "time_of_accident": {
+        "value": "01:20"
+      },
+      "am_pm": {
+        "value": "AM"
+      },
+      "description_of_loss": {
+        "value": "Side mirror cracked while reversing"
+      }
+    },
+    "comparison": {
+      "insured_name": {
+        "gt": "Siti Nur Amalina",
+        "pred": "Siti Nur Amalina",
+        "cer": 0.0
+      },
+      "correspondence_address": {
+        "gt": "8 Jalan Bayan 11900 Bayan Lepas, Penang",
+        "pred": "8 Jalan Bayan 11900 Bayan Lepas, Panang",
+        "cer": 2.56
+      },
+      "mobile_number": {
+        "gt": "0169988776",
+        "pred": "0169988776",
+        "cer": 0.0
+      },
+      "email_id": {
+        "gt": "amalina@gmail.com",
+        "pred": "amalina@gmail.com",
+        "cer": 0.0
+      },
+      "policy_number": {
+        "gt": "MY/NIC/000004",
+        "pred": "MY/NIC/00004",
+        "cer": 7.69
+      },
+      "ncb": {
+        "gt": true,
+        "pred": true,
+        "accuracy": 1
+      },
+      "gap": {
+        "gt": true,
+        "pred": true,
+        "accuracy": 1
+      },
+      "pi": {
+        "gt": false,
+        "pred": true,
+        "accuracy": 0
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "gt": "2024-04-01",
+        "pred": "2024-04-01",
+        "cer": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "gt": "2025-04-01",
+        "pred": "2025-04-01",
+        "cer": 0.0
+      },
+      "vehicle_registration_number": {
+        "gt": "PND3344",
+        "pred": "PND3344",
+        "cer": 0.0
+      },
+      "place_of_accident": {
+        "gt": "Queensbay Mall Parking",
+        "pred": "Queensbay",
+        "cer": 59.09
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "gt": "2024-06-10",
+        "pred": "06/06/2024",
+        "cer": 80.0
+      },
+      "time_of_accident": {
+        "gt": "02:20",
+        "pred": "01:20",
+        "cer": 20.0
+      },
+      "am_pm": {
+        "gt": "PM",
+        "pred": "AM",
+        "accuracy": 0
+      },
+      "description_of_loss": {
+        "gt": "Side mirror cracked while reversing",
+        "pred": "Side mirror cracked while reversing",
+        "cer": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 12.37,
+      "classification_accuracy": 0.5
+    }
+  },
+  {
+    "annotation_id": "5",
+    "prediction": {
+      "insured_name": {
+        "value": "daniel tan wei ming"
+      },
+      "correspondence_address": {
+        "value": "45, jalan kuchai lama 58200 kuala lumpur"
+      },
+      "mobile_number": {
+        "value": "0176655443"
+      },
+      "email_id": {
+        "value": "daniel.tan@gmail.com"
+      },
+      "policy_number": {
+        "value": "MY/NIC/000005"
+      },
+      "ncb": {
+        "value": false
+      },
+      "gap": {
+        "value": false
+      },
+      "pi": {
+        "value": true
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "value": "2024-01-10"
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "value": "2025-01-10"
+      },
+      "vehicle_registration_number": {
+        "value": "VBD7788"
+      },
+      "place_of_accident": {
+        "value": "Mid Valley Megamall"
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "value": "28/02/2024"
+      },
+      "time_of_accident": {
+        "value": "09:00"
+      },
+      "am_pm": {
+        "value": "AM"
+      },
+      "description_of_loss": {
+        "value": "minor scratches on front bumper"
+      }
+    },
+    "comparison": {
+      "insured_name": {
+        "gt": "Daniel Tan Wei Ming",
+        "pred": "daniel tan wei ming",
+        "cer": 0.0
+      },
+      "correspondence_address": {
+        "gt": "45 Jalan Kuchai Lama 58200 Kuala Lumpur",
+        "pred": "45, jalan kuchai lama 58200 kuala lumpur",
+        "cer": 2.56
+      },
+      "mobile_number": {
+        "gt": "0176655443",
+        "pred": "0176655443",
+        "cer": 0.0
+      },
+      "email_id": {
+        "gt": "daniel.tan@gmail.com",
+        "pred": "daniel.tan@gmail.com",
+        "cer": 0.0
+      },
+      "policy_number": {
+        "gt": "MY/NIC/000005",
+        "pred": "MY/NIC/000005",
+        "cer": 0.0
+      },
+      "ncb": {
+        "gt": false,
+        "pred": false,
+        "accuracy": 1
+      },
+      "gap": {
+        "gt": false,
+        "pred": false,
+        "accuracy": 1
+      },
+      "pi": {
+        "gt": true,
+        "pred": true,
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "gt": "2024-01-10",
+        "pred": "2024-01-10",
+        "cer": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "gt": "2025-01-10",
+        "pred": "2025-01-10",
+        "cer": 0.0
+      },
+      "vehicle_registration_number": {
+        "gt": "VBD7788",
+        "pred": "VBD7788",
+        "cer": 0.0
+      },
+      "place_of_accident": {
+        "gt": "Mid Valley Megamall",
+        "pred": "Mid Valley Megamall",
+        "cer": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "gt": "2024-02-28",
+        "pred": "28/02/2024",
+        "cer": 70.0
+      },
+      "time_of_accident": {
+        "gt": "09:00",
+        "pred": "09:00",
+        "cer": 0.0
+      },
+      "am_pm": {
+        "gt": "PM",
+        "pred": "AM",
+        "accuracy": 0
+      },
+      "description_of_loss": {
+        "gt": "Minor scratches on front bumper",
+        "pred": "minor scratches on front bumper",
+        "cer": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 4.15,
+      "classification_accuracy": 0.75
+    }
+  },
+  {
+    "annotation_id": "6",
+    "prediction": {
+      "insured_name": {
+        "value": "Moki Hafiz Rahman"
+      },
+      "correspondence_address": {
+        "value": "10 Jalan Ipoh 51200 Kuala Lumpur"
+      },
+      "mobile_number": {
+        "value": ""
+      },
+      "email_id": {
+        "value": "hafiz-rahman@gmail.com"
+      },
+      "policy_number": {
+        "value": "MY/NIC/000006"
+      },
+      "ncb": {
+        "value": true
+      },
+      "gap": {
+        "value": false
+      },
+      "pi": {
+        "value": true
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "value": "2024-02-01"
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "value": "2025-01-01"
+      },
+      "vehicle_registration_number": {
+        "value": "BKP2211"
+      },
+      "place_of_accident": {
+        "value": "Jalan Ipoh"
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "value": "15/04/2024"
+      },
+      "time_of_accident": {
+        "value": "07:40"
+      },
+      "am_pm": {
+        "value": "AM"
+      },
+      "description_of_loss": {
+        "value": "front bumper cracked after collision"
+      }
+    },
+    "comparison": {
+      "insured_name": {
+        "gt": "Mohd Hafiz Rahman",
+        "pred": "Moki Hafiz Rahman",
+        "cer": 11.76
+      },
+      "correspondence_address": {
+        "gt": "10 Jalan Ipoh 51200 Kuala Lumpur",
+        "pred": "10 Jalan Ipoh 51200 Kuala Lumpur",
+        "cer": 0.0
+      },
+      "mobile_number": {
+        "gt": "0182233445",
+        "pred": "",
+        "cer": 100.0
+      },
+      "email_id": {
+        "gt": "hafiz-rahman@gmail.com",
+        "pred": "hafiz-rahman@gmail.com",
+        "cer": 0.0
+      },
+      "policy_number": {
+        "gt": "MY/NIC/000006",
+        "pred": "MY/NIC/000006",
+        "cer": 0.0
+      },
+      "ncb": {
+        "gt": true,
+        "pred": true,
+        "accuracy": 1
+      },
+      "gap": {
+        "gt": false,
+        "pred": false,
+        "accuracy": 1
+      },
+      "pi": {
+        "gt": true,
+        "pred": true,
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "gt": "2024-03-01",
+        "pred": "2024-02-01",
+        "cer": 10.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "gt": "2025-03-01",
+        "pred": "2025-01-01",
+        "cer": 10.0
+      },
+      "vehicle_registration_number": {
+        "gt": "BKP2211",
+        "pred": "BKP2211",
+        "cer": 0.0
+      },
+      "place_of_accident": {
+        "gt": "Jalan Ipoh",
+        "pred": "Jalan Ipoh",
+        "cer": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "gt": "2024-04-15",
+        "pred": "15/04/2024",
+        "cer": 100.0
+      },
+      "time_of_accident": {
+        "gt": "07:40",
+        "pred": "07:40",
+        "cer": 0.0
+      },
+      "am_pm": {
+        "gt": "AM",
+        "pred": "AM",
+        "accuracy": 1
+      },
+      "description_of_loss": {
+        "gt": "Front bumper cracked after collision",
+        "pred": "front bumper cracked after collision",
+        "cer": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 13.19,
+      "classification_accuracy": 1.0
+    }
+  },
+  {
+    "annotation_id": "7",
+    "prediction": {
+      "insured_name": {
+        "value": "Lim Jim Wei"
+      },
+      "correspondence_address": {
+        "value": "22 Jalan SS2 47300 Petaling Jaya"
+      },
+      "mobile_number": {
+        "value": "0193344556"
+      },
+      "email_id": {
+        "value": "jimwei.lim@gmail.com"
+      },
+      "policy_number": {
+        "value": "MY/NIC/000003"
+      },
+      "ncb": {
+        "value": false
+      },
+      "gap": {
+        "value": false
+      },
+      "pi": {
+        "value": true
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "value": "2024-05-01"
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "value": "2025-05-01"
+      },
+      "vehicle_registration_number": {
+        "value": "PQ48899"
+      },
+      "place_of_accident": {
+        "value": "SS2 Parking Area"
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "value": "22/06/2024"
+      },
+      "time_of_accident": {
+        "value": "01:10"
+      },
+      "am_pm": {
+        "value": "AM"
+      },
+      "description_of_loss": {
+        "value": "Ferr light damaged while reversing"
+      }
+    },
+    "comparison": {
+      "insured_name": {
+        "gt": "Lim Jia Wei",
+        "pred": "Lim Jim Wei",
+        "cer": 9.09
+      },
+      "correspondence_address": {
+        "gt": "22 Jalan SS2 47300 Petaling Jaya",
+        "pred": "22 Jalan SS2 47300 Petaling Jaya",
+        "cer": 0.0
+      },
+      "mobile_number": {
+        "gt": "0193344556",
+        "pred": "0193344556",
+        "cer": 0.0
+      },
+      "email_id": {
+        "gt": "jiawei.lim@gmail.com",
+        "pred": "jimwei.lim@gmail.com",
+        "cer": 5.0
+      },
+      "policy_number": {
+        "gt": "MY/NIC/000007",
+        "pred": "MY/NIC/000003",
+        "cer": 7.69
+      },
+      "ncb": {
+        "gt": false,
+        "pred": false,
+        "accuracy": 1
+      },
+      "gap": {
+        "gt": true,
+        "pred": false,
+        "accuracy": 0
+      },
+      "pi": {
+        "gt": false,
+        "pred": true,
+        "accuracy": 0
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "gt": "2024-05-01",
+        "pred": "2024-05-01",
+        "cer": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "gt": "2025-05-01",
+        "pred": "2025-05-01",
+        "cer": 0.0
+      },
+      "vehicle_registration_number": {
+        "gt": "PQR8899",
+        "pred": "PQ48899",
+        "cer": 14.29
+      },
+      "place_of_accident": {
+        "gt": "SS2 Parking Area",
+        "pred": "SS2 Parking Area",
+        "cer": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "gt": "2024-06-22",
+        "pred": "22/06/2024",
+        "cer": 60.0
+      },
+      "time_of_accident": {
+        "gt": "01:10",
+        "pred": "01:10",
+        "cer": 0.0
+      },
+      "am_pm": {
+        "gt": "PM",
+        "pred": "AM",
+        "accuracy": 0
+      },
+      "description_of_loss": {
+        "gt": "Rear light damaged while reversing",
+        "pred": "Ferr light damaged while reversing",
+        "cer": 5.88
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 6.74,
+      "classification_accuracy": 0.25
+    }
+  },
+  {
+    "annotation_id": "8",
+    "prediction": {
+      "insured_name": {
+        "value": "Kavitha Kani Subramaniam"
+      },
+      "correspondence_address": {
+        "value": "18 Jalan Klang Lama 58000 Kuala Lumpur"
+      },
+      "mobile_number": {
+        "value": "0119998776"
+      },
+      "email_id": {
+        "value": "kavitha.rani@gmail.com"
+      },
+      "policy_number": {
+        "value": "MY/NIC/000008"
+      },
+      "ncb": {
+        "value": true
+      },
+      "gap": {
+        "value": true
+      },
+      "pi": {
+        "value": true
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "value": "2024-06-01"
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "value": "2025-06-01"
+      },
+      "vehicle_registration_number": {
+        "value": "WRT5566"
+      },
+      "place_of_accident": {
+        "value": "Old Klang Road"
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "value": "05/07/2024"
+      },
+      "time_of_accident": {
+        "value": "05:50"
+      },
+      "am_pm": {
+        "value": "PM"
+      },
+      "description_of_loss": {
+        "value": "Side panel dented during lane merge"
+      }
+    },
+    "comparison": {
+      "insured_name": {
+        "gt": "Kavitha Rani Subramaniam",
+        "pred": "Kavitha Kani Subramaniam",
+        "cer": 4.17
+      },
+      "correspondence_address": {
+        "gt": "18 Jalan Klang Lama 58000 Kuala Lumpur",
+        "pred": "18 Jalan Klang Lama 58000 Kuala Lumpur",
+        "cer": 0.0
+      },
+      "mobile_number": {
+        "gt": "0119988776",
+        "pred": "0119998776",
+        "cer": 10.0
+      },
+      "email_id": {
+        "gt": "kavitha.rani@gmail.com",
+        "pred": "kavitha.rani@gmail.com",
+        "cer": 0.0
+      },
+      "policy_number": {
+        "gt": "MY/NIC/000008",
+        "pred": "MY/NIC/000008",
+        "cer": 0.0
+      },
+      "ncb": {
+        "gt": true,
+        "pred": true,
+        "accuracy": 1
+      },
+      "gap": {
+        "gt": false,
+        "pred": true,
+        "accuracy": 0
+      },
+      "pi": {
+        "gt": true,
+        "pred": true,
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "gt": "2024-06-01",
+        "pred": "2024-06-01",
+        "cer": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "gt": "2025-06-01",
+        "pred": "2025-06-01",
+        "cer": 0.0
+      },
+      "vehicle_registration_number": {
+        "gt": "WRT5566",
+        "pred": "WRT5566",
+        "cer": 0.0
+      },
+      "place_of_accident": {
+        "gt": "Old Klang Road",
+        "pred": "Old Klang Road",
+        "cer": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "gt": "2024-07-05",
+        "pred": "05/07/2024",
+        "cer": 80.0
+      },
+      "time_of_accident": {
+        "gt": "05:50",
+        "pred": "05:50",
+        "cer": 0.0
+      },
+      "am_pm": {
+        "gt": "PM",
+        "pred": "PM",
+        "accuracy": 1
+      },
+      "description_of_loss": {
+        "gt": "Side panel dented during lane merge",
+        "pred": "Side panel dented during lane merge",
+        "cer": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 5.05,
+      "classification_accuracy": 0.75
+    }
+  },
+  {
+    "annotation_id": "9",
+    "prediction": {
+      "insured_name": {
+        "value": "Azman Bin Salleh"
+      },
+      "correspondence_address": {
+        "value": "5 Jalan Pair Putih 1600 Kota Bharu"
+      },
+      "mobile_number": {
+        "value": "6015667189"
+      },
+      "email_id": {
+        "value": "azman.salleh@gmail.com"
+      },
+      "policy_number": {
+        "value": "NY/NLC/000009"
+      },
+      "ncb": {
+        "value": true
+      },
+      "gap": {
+        "value": true
+      },
+      "pi": {
+        "value": false
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "value": "2024-01-20"
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "value": "2025-01-20"
+      },
+      "vehicle_registration_number": {
+        "value": "DKR3345"
+      },
+      "place_of_accident": {
+        "value": "Jalan Pair Putih"
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "value": "24/02/2024"
+      },
+      "time_of_accident": {
+        "value": "11:25"
+      },
+      "am_pm": {
+        "value": "AM"
+      },
+      "description_of_loss": {
+        "value": "Windshield cracked by flying stone"
+      }
+    },
+    "comparison": {
+      "insured_name": {
+        "gt": "Azman Bin Salleh",
+        "pred": "Azman Bin Salleh",
+        "cer": 0.0
+      },
+      "correspondence_address": {
+        "gt": "5 Jalan Pasir Putih 16100 Kota Bharu",
+        "pred": "5 Jalan Pair Putih 1600 Kota Bharu",
+        "cer": 5.56
+      },
+      "mobile_number": {
+        "gt": "+60156677889",
+        "pred": "6015667189",
+        "cer": 25.0
+      },
+      "email_id": {
+        "gt": "azman.salleh@gmail.com",
+        "pred": "azman.salleh@gmail.com",
+        "cer": 0.0
+      },
+      "policy_number": {
+        "gt": "MY/NIC/000009",
+        "pred": "NY/NLC/000009",
+        "cer": 15.38
+      },
+      "ncb": {
+        "gt": false,
+        "pred": true,
+        "accuracy": 0
+      },
+      "gap": {
+        "gt": false,
+        "pred": true,
+        "accuracy": 0
+      },
+      "pi": {
+        "gt": false,
+        "pred": false,
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "gt": "2024-01-20",
+        "pred": "2024-01-20",
+        "cer": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "gt": "2025-01-20",
+        "pred": "2025-01-20",
+        "cer": 0.0
+      },
+      "vehicle_registration_number": {
+        "gt": "DKR3345",
+        "pred": "DKR3345",
+        "cer": 0.0
+      },
+      "place_of_accident": {
+        "gt": "Jalan Pasir Putih",
+        "pred": "Jalan Pair Putih",
+        "cer": 5.88
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "gt": "2024-02-14",
+        "pred": "24/02/2024",
+        "cer": 60.0
+      },
+      "time_of_accident": {
+        "gt": "11:25",
+        "pred": "11:25",
+        "cer": 0.0
+      },
+      "am_pm": {
+        "gt": "AM",
+        "pred": "AM",
+        "accuracy": 1
+      },
+      "description_of_loss": {
+        "gt": "Windshield cracked by flying stone",
+        "pred": "Windshield cracked by flying stone",
+        "cer": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 7.29,
+      "classification_accuracy": 0.5
+    }
+  },
+  {
+    "annotation_id": "10",
+    "prediction": {
+      "insured_name": {
+        "value": "Ainy Aina Sofea Ahmad"
+      },
+      "correspondence_address": {
+        "value": "81300 Skudai 9 Jalan Indah"
+      },
+      "mobile_number": {
+        "value": "6012998876"
+      },
+      "email_id": {
+        "value": "qinasafea@gmail.com"
+      },
+      "policy_number": {
+        "value": "MY/NIC/000010"
+      },
+      "ncb": {
+        "value": true
+      },
+      "gap": {
+        "value": false
+      },
+      "pi": {
+        "value": true
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "value": "2024-03-15"
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "value": "2025-03-15"
+      },
+      "vehicle_registration_number": {
+        "value": "JTR4455"
+      },
+      "place_of_accident": {
+        "value": "Skudai Parade Area"
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "value": "02/04/2024"
+      },
+      "time_of_accident": {
+        "value": "02:35"
+      },
+      "am_pm": {
+        "value": "AM"
+      },
+      "description_of_loss": {
+        "value": "Minor rear collision at traffic light."
+      }
+    },
+    "comparison": {
+      "insured_name": {
+        "gt": "Aina Sofea Ahmad",
+        "pred": "Ainy Aina Sofea Ahmad",
+        "cer": 31.25
+      },
+      "correspondence_address": {
+        "gt": "9 Jalan Indah 81300 Skudai",
+        "pred": "81300 Skudai 9 Jalan Indah",
+        "cer": 84.62
+      },
+      "mobile_number": {
+        "gt": "+60129988776",
+        "pred": "6012998876",
+        "cer": 16.67
+      },
+      "email_id": {
+        "gt": "ainasofea@gmail.com",
+        "pred": "qinasafea@gmail.com",
+        "cer": 10.53
+      },
+      "policy_number": {
+        "gt": "MY/NIC/000010",
+        "pred": "MY/NIC/000010",
+        "cer": 0.0
+      },
+      "ncb": {
+        "gt": true,
+        "pred": true,
+        "accuracy": 1
+      },
+      "gap": {
+        "gt": true,
+        "pred": false,
+        "accuracy": 0
+      },
+      "pi": {
+        "gt": true,
+        "pred": true,
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "gt": "2024-03-15",
+        "pred": "2024-03-15",
+        "cer": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "gt": "2025-03-15",
+        "pred": "2025-03-15",
+        "cer": 0.0
+      },
+      "vehicle_registration_number": {
+        "gt": "JTR4455",
+        "pred": "JTR4455",
+        "cer": 0.0
+      },
+      "place_of_accident": {
+        "gt": "Skudai Parade Area",
+        "pred": "Skudai Parade Area",
+        "cer": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "gt": "2024-04-02",
+        "pred": "02/04/2024",
+        "cer": 60.0
+      },
+      "time_of_accident": {
+        "gt": "03:35",
+        "pred": "02:35",
+        "cer": 20.0
+      },
+      "am_pm": {
+        "gt": "PM",
+        "pred": "AM",
+        "accuracy": 0
+      },
+      "description_of_loss": {
+        "gt": "Minor rear collision at traffic light",
+        "pred": "Minor rear collision at traffic light.",
+        "cer": 2.7
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 21.31,
+      "classification_accuracy": 0.5
+    }
+  },
+  {
+    "annotation_id": "11",
+    "prediction": {
+      "insured_name": {
+        "value": "Farah Nadia Zainal"
+      },
+      "correspondence_address": {
+        "value": "14 Jalan Setapak 53100 Kuching Lumpur"
+      },
+      "mobile_number": {
+        "value": "0134567890"
+      },
+      "email_id": {
+        "value": "forahnadia@gmail.com"
+      },
+      "policy_number": {
+        "value": "MY/NIC/000011"
+      },
+      "ncb": {
+        "value": true
+      },
+      "gap": {
+        "value": false
+      },
+      "pi": {
+        "value": false
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "value": "2024-02-01"
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "value": "2025-02-01"
+      },
+      "vehicle_registration_number": {
+        "value": "WQE1122"
+      },
+      "place_of_accident": {
+        "value": "Setapak Central"
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "value": "08/03/2024"
+      },
+      "time_of_accident": {
+        "value": "04:10"
+      },
+      "am_pm": {
+        "value": "AM"
+      },
+      "description_of_loss": {
+        "value": "Front bumper scratched by parked vehicle"
+      }
+    },
+    "comparison": {
+      "insured_name": {
+        "gt": "Farah Nadia Zainal",
+        "pred": "Farah Nadia Zainal",
+        "cer": 0.0
+      },
+      "correspondence_address": {
+        "gt": "14 Jalan Setapak 53100 Kuala Lumpur",
+        "pred": "14 Jalan Setapak 53100 Kuching Lumpur",
+        "cer": 14.29
+      },
+      "mobile_number": {
+        "gt": "0134455667",
+        "pred": "0134567890",
+        "cer": 60.0
+      },
+      "email_id": {
+        "gt": "farahnadia@gmail.com",
+        "pred": "forahnadia@gmail.com",
+        "cer": 5.0
+      },
+      "policy_number": {
+        "gt": "MY/NIC/000011",
+        "pred": "MY/NIC/000011",
+        "cer": 0.0
+      },
+      "ncb": {
+        "gt": true,
+        "pred": true,
+        "accuracy": 1
+      },
+      "gap": {
+        "gt": false,
+        "pred": false,
+        "accuracy": 1
+      },
+      "pi": {
+        "gt": true,
+        "pred": false,
+        "accuracy": 0
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "gt": "2024-02-01",
+        "pred": "2024-02-01",
+        "cer": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "gt": "2025-02-01",
+        "pred": "2025-02-01",
+        "cer": 0.0
+      },
+      "vehicle_registration_number": {
+        "gt": "WQE1122",
+        "pred": "WQE1122",
+        "cer": 0.0
+      },
+      "place_of_accident": {
+        "gt": "Setapak Central",
+        "pred": "Setapak Central",
+        "cer": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "gt": "2024-03-08",
+        "pred": "08/03/2024",
+        "cer": 80.0
+      },
+      "time_of_accident": {
+        "gt": "04:10",
+        "pred": "04:10",
+        "cer": 0.0
+      },
+      "am_pm": {
+        "gt": "PM",
+        "pred": "AM",
+        "accuracy": 0
+      },
+      "description_of_loss": {
+        "gt": "Front bumper scratched by parked vehicle",
+        "pred": "Front bumper scratched by parked vehicle",
+        "cer": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 10.36,
+      "classification_accuracy": 0.5
+    }
+  },
+  {
+    "annotation_id": "12",
+    "prediction": {
+      "insured_name": {
+        "value": "Cheng Wei Jian"
+      },
+      "correspondence_address": {
+        "value": "30 Jolan Burma 10050 George Town"
+      },
+      "mobile_number": {
+        "value": "0167788990"
+      },
+      "email_id": {
+        "value": "weijian.cheng@gmail.com"
+      },
+      "policy_number": {
+        "value": "MY/NIC/000012"
+      },
+      "ncb": {
+        "value": true
+      },
+      "gap": {
+        "value": true
+      },
+      "pi": {
+        "value": true
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "value": "2024-05-10"
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "value": "2025-05-10"
+      },
+      "vehicle_registration_number": {
+        "value": "PNG2233"
+      },
+      "place_of_accident": {
+        "value": "Jolan Burma"
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "value": "12/30"
+      },
+      "time_of_accident": {
+        "value": "08:00"
+      },
+      "am_pm": {
+        "value": "AM"
+      },
+      "description_of_loss": {
+        "value": "Rear bumper dented during traffic"
+      }
+    },
+    "comparison": {
+      "insured_name": {
+        "gt": "Chong Wei Jian",
+        "pred": "Cheng Wei Jian",
+        "cer": 7.14
+      },
+      "correspondence_address": {
+        "gt": "30 Jalan Burma 10050 George Town",
+        "pred": "30 Jolan Burma 10050 George Town",
+        "cer": 3.12
+      },
+      "mobile_number": {
+        "gt": "0167788990",
+        "pred": "0167788990",
+        "cer": 0.0
+      },
+      "email_id": {
+        "gt": "weijian.chong@gmail.com",
+        "pred": "weijian.cheng@gmail.com",
+        "cer": 4.35
+      },
+      "policy_number": {
+        "gt": "MY/NIC/000012",
+        "pred": "MY/NIC/000012",
+        "cer": 0.0
+      },
+      "ncb": {
+        "gt": false,
+        "pred": true,
+        "accuracy": 0
+      },
+      "gap": {
+        "gt": true,
+        "pred": true,
+        "accuracy": 1
+      },
+      "pi": {
+        "gt": false,
+        "pred": true,
+        "accuracy": 0
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "gt": "2024-05-10",
+        "pred": "2024-05-10",
+        "cer": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "gt": "2025-05-10",
+        "pred": "2025-05-10",
+        "cer": 0.0
+      },
+      "vehicle_registration_number": {
+        "gt": "PNG2233",
+        "pred": "PNG2233",
+        "cer": 0.0
+      },
+      "place_of_accident": {
+        "gt": "Jalan Burma",
+        "pred": "Jolan Burma",
+        "cer": 9.09
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "gt": "2024-06-01",
+        "pred": "12/30",
+        "cer": 80.0
+      },
+      "time_of_accident": {
+        "gt": "12:30",
+        "pred": "08:00",
+        "cer": 60.0
+      },
+      "am_pm": {
+        "gt": "PM",
+        "pred": "AM",
+        "accuracy": 0
+      },
+      "description_of_loss": {
+        "gt": "Rear bumper dented during traffic jam",
+        "pred": "Rear bumper dented during traffic",
+        "cer": 10.81
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 10.44,
+      "classification_accuracy": 0.25
+    }
+  },
+  {
+    "annotation_id": "13",
+    "prediction": {
+      "insured_name": {
+        "value": "Ramesh Kumar Pillai"
+      },
+      "correspondence_address": {
+        "value": "7 Jalan Santosa 41200 Klang"
+      },
+      "mobile_number": {
+        "value": "0178899001"
+      },
+      "email_id": {
+        "value": "ramesh.pillai@gmail.com"
+      },
+      "policy_number": {
+        "value": "MY/NIC/000013"
+      },
+      "ncb": {
+        "value": true
+      },
+      "gap": {
+        "value": false
+      },
+      "pi": {
+        "value": true
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "value": "2024-01-05"
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "value": "2025-01-05"
+      },
+      "vehicle_registration_number": {
+        "value": "KLG5577"
+      },
+      "place_of_accident": {
+        "value": "Jalan Menu"
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "value": "18/02/2024"
+      },
+      "time_of_accident": {
+        "value": "09:10"
+      },
+      "am_pm": {
+        "value": "PM"
+      },
+      "description_of_loss": {
+        "value": "Boonet scratched after sudden stop"
+      }
+    },
+    "comparison": {
+      "insured_name": {
+        "gt": "Ramesh Kumar Pillai",
+        "pred": "Ramesh Kumar Pillai",
+        "cer": 0.0
+      },
+      "correspondence_address": {
+        "gt": "7 Jalan Sentosa 41200 Klang",
+        "pred": "7 Jalan Santosa 41200 Klang",
+        "cer": 3.7
+      },
+      "mobile_number": {
+        "gt": "0178899001",
+        "pred": "0178899001",
+        "cer": 0.0
+      },
+      "email_id": {
+        "gt": "ramesh.pillai@gmail.com",
+        "pred": "ramesh.pillai@gmail.com",
+        "cer": 0.0
+      },
+      "policy_number": {
+        "gt": "MY/NIC/000013",
+        "pred": "MY/NIC/000013",
+        "cer": 0.0
+      },
+      "ncb": {
+        "gt": true,
+        "pred": true,
+        "accuracy": 1
+      },
+      "gap": {
+        "gt": false,
+        "pred": false,
+        "accuracy": 1
+      },
+      "pi": {
+        "gt": true,
+        "pred": true,
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "gt": "2024-01-05",
+        "pred": "2024-01-05",
+        "cer": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "gt": "2025-01-05",
+        "pred": "2025-01-05",
+        "cer": 0.0
+      },
+      "vehicle_registration_number": {
+        "gt": "KLG5567",
+        "pred": "KLG5577",
+        "cer": 14.29
+      },
+      "place_of_accident": {
+        "gt": "Jalan Meru",
+        "pred": "Jalan Menu",
+        "cer": 10.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "gt": "2024-02-18",
+        "pred": "18/02/2024",
+        "cer": 80.0
+      },
+      "time_of_accident": {
+        "gt": "09:10",
+        "pred": "09:10",
+        "cer": 0.0
+      },
+      "am_pm": {
+        "gt": "AM",
+        "pred": "PM",
+        "accuracy": 0
+      },
+      "description_of_loss": {
+        "gt": "Boonet scratched after sudden stop",
+        "pred": "Boonet scratched after sudden stop",
+        "cer": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 6.18,
+      "classification_accuracy": 0.75
+    }
+  },
+  {
+    "annotation_id": "14",
+    "prediction": {
+      "insured_name": {
+        "value": "Nobila Syahrah Osman"
+      },
+      "correspondence_address": {
+        "value": "11 Sajan University 43600 Bng"
+      },
+      "mobile_number": {
+        "value": "012766554"
+      },
+      "email_id": {
+        "value": "nobil.osman@gmail.com"
+      },
+      "policy_number": {
+        "value": "MY/NXC/00014"
+      },
+      "ncb": {
+        "value": true
+      },
+      "gap": {
+        "value": true
+      },
+      "pi": {
+        "value": true
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "value": "2024-04-10"
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "value": "2025-04-20"
+      },
+      "vehicle_registration_number": {
+        "value": "BNG7188"
+      },
+      "place_of_accident": {
+        "value": "UKM Campus Road"
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "value": "05/05/2024"
+      },
+      "time_of_accident": {
+        "value": "06:05"
+      },
+      "am_pm": {
+        "value": "AM"
+      },
+      "description_of_loss": {
+        "value": "Side mirror damaged by motorcycle"
+      }
+    },
+    "comparison": {
+      "insured_name": {
+        "gt": "Nabila Syahirah Osman",
+        "pred": "Nobila Syahrah Osman",
+        "cer": 9.52
+      },
+      "correspondence_address": {
+        "gt": "11 Jalan Universiti 43600 Bangi",
+        "pred": "11 Sajan University 43600 Bng",
+        "cer": 16.13
+      },
+      "mobile_number": {
+        "gt": "0127766554",
+        "pred": "012766554",
+        "cer": 10.0
+      },
+      "email_id": {
+        "gt": "nabila.osman@gmail.com",
+        "pred": "nobil.osman@gmail.com",
+        "cer": 9.09
+      },
+      "policy_number": {
+        "gt": "MY/NIC/000014",
+        "pred": "MY/NXC/00014",
+        "cer": 15.38
+      },
+      "ncb": {
+        "gt": false,
+        "pred": true,
+        "accuracy": 0
+      },
+      "gap": {
+        "gt": true,
+        "pred": true,
+        "accuracy": 1
+      },
+      "pi": {
+        "gt": false,
+        "pred": true,
+        "accuracy": 0
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "gt": "2024-04-20",
+        "pred": "2024-04-10",
+        "cer": 10.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "gt": "2025-04-20",
+        "pred": "2025-04-20",
+        "cer": 0.0
+      },
+      "vehicle_registration_number": {
+        "gt": "BNG7788",
+        "pred": "BNG7188",
+        "cer": 14.29
+      },
+      "place_of_accident": {
+        "gt": "UKM Campus Road",
+        "pred": "UKM Campus Road",
+        "cer": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "gt": "2024-05-05",
+        "pred": "05/05/2024",
+        "cer": 80.0
+      },
+      "time_of_accident": {
+        "gt": "06:05",
+        "pred": "06:05",
+        "cer": 0.0
+      },
+      "am_pm": {
+        "gt": "PM",
+        "pred": "AM",
+        "accuracy": 0
+      },
+      "description_of_loss": {
+        "gt": "Side mirror damaged by motorcycle",
+        "pred": "Side mirror damaged by motorcycle",
+        "cer": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 11.76,
+      "classification_accuracy": 0.25
+    }
+  },
+  {
+    "annotation_id": "15",
+    "prediction": {
+      "insured_name": {
+        "value": "Hakin Azlan"
+      },
+      "correspondence_address": {
+        "value": "3 Jalal Posa 75450 Melaka"
+      },
+      "mobile_number": {
+        "value": "0198877665"
+      },
+      "email_id": {
+        "value": "hakin.azlan@gmail.com"
+      },
+      "policy_number": {
+        "value": "MY/NIC/000015"
+      },
+      "ncb": {
+        "value": true
+      },
+      "gap": {
+        "value": false
+      },
+      "pi": {
+        "value": true
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "value": "2024-02-10"
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "value": "2025-02-10"
+      },
+      "vehicle_registration_number": {
+        "value": "MLK3344"
+      },
+      "place_of_accident": {
+        "value": "Talang Ager Kerh"
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "value": "04/03/2024"
+      },
+      "time_of_accident": {
+        "value": "08:30"
+      },
+      "am_pm": {
+        "value": "AM"
+      },
+      "description_of_loss": {
+        "value": "Rear collision during raining conditions"
+      }
+    },
+    "comparison": {
+      "insured_name": {
+        "gt": "Hakim Azlan",
+        "pred": "Hakin Azlan",
+        "cer": 9.09
+      },
+      "correspondence_address": {
+        "gt": "3 Jalan Desa 75450 Melaka",
+        "pred": "3 Jalal Posa 75450 Melaka",
+        "cer": 12.0
+      },
+      "mobile_number": {
+        "gt": "0198877665",
+        "pred": "0198877665",
+        "cer": 0.0
+      },
+      "email_id": {
+        "gt": "hakim.azlan@gmail.com",
+        "pred": "hakin.azlan@gmail.com",
+        "cer": 4.76
+      },
+      "policy_number": {
+        "gt": "MY/NIC/000015",
+        "pred": "MY/NIC/000015",
+        "cer": 0.0
+      },
+      "ncb": {
+        "gt": true,
+        "pred": true,
+        "accuracy": 1
+      },
+      "gap": {
+        "gt": false,
+        "pred": false,
+        "accuracy": 1
+      },
+      "pi": {
+        "gt": true,
+        "pred": true,
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "gt": "2024-02-10",
+        "pred": "2024-02-10",
+        "cer": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "gt": "2025-02-10",
+        "pred": "2025-02-10",
+        "cer": 0.0
+      },
+      "vehicle_registration_number": {
+        "gt": "MLK3344",
+        "pred": "MLK3344",
+        "cer": 0.0
+      },
+      "place_of_accident": {
+        "gt": "Jalan Ayer Keroh",
+        "pred": "Talang Ager Kerh",
+        "cer": 25.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "gt": "2024-03-14",
+        "pred": "04/03/2024",
+        "cer": 70.0
+      },
+      "time_of_accident": {
+        "gt": "08:50",
+        "pred": "08:30",
+        "cer": 20.0
+      },
+      "am_pm": {
+        "gt": "AM",
+        "pred": "AM",
+        "accuracy": 1
+      },
+      "description_of_loss": {
+        "gt": "Rear collision during rainy conditions",
+        "pred": "Rear collision during raining conditions",
+        "cer": 7.89
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 11.36,
+      "classification_accuracy": 1.0
+    }
+  },
+  {
+    "annotation_id": "16",
+    "prediction": {
+      "insured_name": {
+        "value": "Shirin Lee Mei Xin"
+      },
+      "correspondence_address": {
+        "value": "19 Jalan Larkin 83050 Johor Bahru"
+      },
+      "mobile_number": {
+        "value": "0165549432"
+      },
+      "email_id": {
+        "value": "meixin.lee@gmail.com"
+      },
+      "policy_number": {
+        "value": "MY/NIC/000016"
+      },
+      "ncb": {
+        "value": true
+      },
+      "gap": {
+        "value": false
+      },
+      "pi": {
+        "value": true
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "value": "2024-06-15"
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "value": "2025-06-15"
+      },
+      "vehicle_registration_number": {
+        "value": "JHR9988"
+      },
+      "place_of_accident": {
+        "value": "Larkin Central"
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "value": "02/07/2024"
+      },
+      "time_of_accident": {
+        "value": "07:15"
+      },
+      "am_pm": {
+        "value": "AM"
+      },
+      "description_of_loss": {
+        "value": "Front bumper damaged while parking"
+      }
+    },
+    "comparison": {
+      "insured_name": {
+        "gt": "Sabrina Lee Mei Xin",
+        "pred": "Shirin Lee Mei Xin",
+        "cer": 15.79
+      },
+      "correspondence_address": {
+        "gt": "19 Jalan Larkin 83050 Johor Bahru",
+        "pred": "19 Jalan Larkin 83050 Johor Bahru",
+        "cer": 0.0
+      },
+      "mobile_number": {
+        "gt": "0165544332",
+        "pred": "0165549432",
+        "cer": 20.0
+      },
+      "email_id": {
+        "gt": "meixin.lee@gmail.com",
+        "pred": "meixin.lee@gmail.com",
+        "cer": 0.0
+      },
+      "policy_number": {
+        "gt": "MY/NIC/000016",
+        "pred": "MY/NIC/000016",
+        "cer": 0.0
+      },
+      "ncb": {
+        "gt": false,
+        "pred": true,
+        "accuracy": 0
+      },
+      "gap": {
+        "gt": true,
+        "pred": false,
+        "accuracy": 0
+      },
+      "pi": {
+        "gt": true,
+        "pred": true,
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "gt": "2024-06-15",
+        "pred": "2024-06-15",
+        "cer": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "gt": "2025-06-15",
+        "pred": "2025-06-15",
+        "cer": 0.0
+      },
+      "vehicle_registration_number": {
+        "gt": "JHR9988",
+        "pred": "JHR9988",
+        "cer": 0.0
+      },
+      "place_of_accident": {
+        "gt": "Larkin Sentral",
+        "pred": "Larkin Central",
+        "cer": 7.14
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "gt": "2024-07-02",
+        "pred": "02/07/2024",
+        "cer": 60.0
+      },
+      "time_of_accident": {
+        "gt": "07:15",
+        "pred": "07:15",
+        "cer": 0.0
+      },
+      "am_pm": {
+        "gt": "PM",
+        "pred": "AM",
+        "accuracy": 0
+      },
+      "description_of_loss": {
+        "gt": "Front bumper damaged while parking",
+        "pred": "Front bumper damaged while parking",
+        "cer": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 6.49,
+      "classification_accuracy": 0.25
+    }
+  },
+  {
+    "annotation_id": "17",
+    "prediction": {
+      "insured_name": {
+        "value": "Zulkifli Ahmad"
+      },
+      "correspondence_address": {
+        "value": "6 Jalan Sultan 20000 Kuala Terengganu"
+      },
+      "mobile_number": {
+        "value": "0143322110"
+      },
+      "email_id": {
+        "value": "zulkifli.ahmad@gmail.com"
+      },
+      "policy_number": {
+        "value": "MY/NIC 100017"
+      },
+      "ncb": {
+        "value": true
+      },
+      "gap": {
+        "value": false
+      },
+      "pi": {
+        "value": false
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "value": "2024-01-25"
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "value": "2025-01-25"
+      },
+      "vehicle_registration_number": {
+        "value": "TRG4433"
+      },
+      "place_of_accident": {
+        "value": "Jalan Sultan Zainal Abidin"
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "value": "09/02/2024"
+      },
+      "time_of_accident": {
+        "value": "10:40"
+      },
+      "am_pm": {
+        "value": "AM"
+      },
+      "description_of_loss": {
+        "value": "Minor collision at junction"
+      }
+    },
+    "comparison": {
+      "insured_name": {
+        "gt": "Zulkifli Ahmad",
+        "pred": "Zulkifli Ahmad",
+        "cer": 0.0
+      },
+      "correspondence_address": {
+        "gt": "6 Jalan Sultan 20000 Kuala Terengganu",
+        "pred": "6 Jalan Sultan 20000 Kuala Terengganu",
+        "cer": 0.0
+      },
+      "mobile_number": {
+        "gt": "0143322110",
+        "pred": "0143322110",
+        "cer": 0.0
+      },
+      "email_id": {
+        "gt": "zulkifli.ahmad@gmail.com",
+        "pred": "zulkifli.ahmad@gmail.com",
+        "cer": 0.0
+      },
+      "policy_number": {
+        "gt": "MY/NIC/000017",
+        "pred": "MY/NIC 100017",
+        "cer": 15.38
+      },
+      "ncb": {
+        "gt": true,
+        "pred": true,
+        "accuracy": 1
+      },
+      "gap": {
+        "gt": false,
+        "pred": false,
+        "accuracy": 1
+      },
+      "pi": {
+        "gt": false,
+        "pred": false,
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "gt": "2024-01-25",
+        "pred": "2024-01-25",
+        "cer": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "gt": "2025-01-25",
+        "pred": "2025-01-25",
+        "cer": 0.0
+      },
+      "vehicle_registration_number": {
+        "gt": "TRG4455",
+        "pred": "TRG4433",
+        "cer": 28.57
+      },
+      "place_of_accident": {
+        "gt": "Jalan Sultan Zainal Abidin",
+        "pred": "Jalan Sultan Zainal Abidin",
+        "cer": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "gt": "2024-02-09",
+        "pred": "09/02/2024",
+        "cer": 80.0
+      },
+      "time_of_accident": {
+        "gt": "10:40",
+        "pred": "10:40",
+        "cer": 0.0
+      },
+      "am_pm": {
+        "gt": "AM",
+        "pred": "AM",
+        "accuracy": 1
+      },
+      "description_of_loss": {
+        "gt": "Minor collision at junction",
+        "pred": "Minor collision at junction",
+        "cer": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 6.22,
+      "classification_accuracy": 1.0
+    }
+  },
+  {
+    "annotation_id": "18",
+    "prediction": {
+      "insured_name": {
+        "value": "Afif Hakimi Nor"
+      },
+      "correspondence_address": {
+        "value": "31 Jalan Alor 50200 Kuala Lumpur"
+      },
+      "mobile_number": {
+        "value": "0187766554"
+      },
+      "email_id": {
+        "value": "afif.hakim@gmail.com"
+      },
+      "policy_number": {
+        "value": "MY/NIC/00098"
+      },
+      "ncb": {
+        "value": true
+      },
+      "gap": {
+        "value": false
+      },
+      "pi": {
+        "value": true
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "value": "2024-03-05"
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "value": "2025-03-05"
+      },
+      "vehicle_registration_number": {
+        "value": "ALR6677"
+      },
+      "place_of_accident": {
+        "value": "Jalan Alor"
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "value": "11/04/2024"
+      },
+      "time_of_accident": {
+        "value": "11:55"
+      },
+      "am_pm": {
+        "value": "AM"
+      },
+      "description_of_loss": {
+        "value": "Scratches on side door"
+      }
+    },
+    "comparison": {
+      "insured_name": {
+        "gt": "Afiq Hakimi Noor",
+        "pred": "Afif Hakimi Nor",
+        "cer": 12.5
+      },
+      "correspondence_address": {
+        "gt": "21 Jalan Alor 50200 Kuala Lumpur",
+        "pred": "31 Jalan Alor 50200 Kuala Lumpur",
+        "cer": 3.12
+      },
+      "mobile_number": {
+        "gt": "0187766554",
+        "pred": "0187766554",
+        "cer": 0.0
+      },
+      "email_id": {
+        "gt": "afiq.hakimi@gmail.com",
+        "pred": "afif.hakim@gmail.com",
+        "cer": 9.52
+      },
+      "policy_number": {
+        "gt": "MY/NIC/000018",
+        "pred": "MY/NIC/00098",
+        "cer": 15.38
+      },
+      "ncb": {
+        "gt": false,
+        "pred": true,
+        "accuracy": 0
+      },
+      "gap": {
+        "gt": true,
+        "pred": false,
+        "accuracy": 0
+      },
+      "pi": {
+        "gt": true,
+        "pred": true,
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "gt": "2024-03-05",
+        "pred": "2024-03-05",
+        "cer": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "gt": "2025-03-05",
+        "pred": "2025-03-05",
+        "cer": 0.0
+      },
+      "vehicle_registration_number": {
+        "gt": "ALR6677",
+        "pred": "ALR6677",
+        "cer": 0.0
+      },
+      "place_of_accident": {
+        "gt": "Jalan Alor",
+        "pred": "Jalan Alor",
+        "cer": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "gt": "2024-04-11",
+        "pred": "11/04/2024",
+        "cer": 100.0
+      },
+      "time_of_accident": {
+        "gt": "11:55",
+        "pred": "11:55",
+        "cer": 0.0
+      },
+      "am_pm": {
+        "gt": "PM",
+        "pred": "AM",
+        "accuracy": 0
+      },
+      "description_of_loss": {
+        "gt": "Scratches on side door",
+        "pred": "Scratches on side door",
+        "cer": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 10.24,
+      "classification_accuracy": 0.25
+    }
+  },
+  {
+    "annotation_id": "19",
+    "prediction": {
+      "insured_name": {
+        "value": "Nar Hazwan Idris"
+      },
+      "correspondence_address": {
+        "value": "4 Jalan Damri Damai 88000 Kota Kota Kinabalu"
+      },
+      "mobile_number": {
+        "value": "01366655443"
+      },
+      "email_id": {
+        "value": "hazwani.idris@gmail.com"
+      },
+      "policy_number": {
+        "value": "NY/NIC/000619"
+      },
+      "ncb": {
+        "value": true
+      },
+      "gap": {
+        "value": true
+      },
+      "pi": {
+        "value": true
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "value": "2024-02-18"
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "value": "2025-02-18"
+      },
+      "vehicle_registration_number": {
+        "value": "SAB9899"
+      },
+      "place_of_accident": {
+        "value": "Jalan Lintas"
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "value": "03/02/2024"
+      },
+      "time_of_accident": {
+        "value": "04:45"
+      },
+      "am_pm": {
+        "value": "PM"
+      },
+      "description_of_loss": {
+        "value": "rear bumper damaged during congestion"
+      }
+    },
+    "comparison": {
+      "insured_name": {
+        "gt": "Nor Hazwani Idris",
+        "pred": "Nar Hazwan Idris",
+        "cer": 11.76
+      },
+      "correspondence_address": {
+        "gt": "4 Jalan Damai 88000 Kota Kinabalu",
+        "pred": "4 Jalan Damri Damai 88000 Kota Kota Kinabalu",
+        "cer": 33.33
+      },
+      "mobile_number": {
+        "gt": "0136655443",
+        "pred": "01366655443",
+        "cer": 10.0
+      },
+      "email_id": {
+        "gt": "hazwani.idris@gmail.com",
+        "pred": "hazwani.idris@gmail.com",
+        "cer": 0.0
+      },
+      "policy_number": {
+        "gt": "MY/NIC/000019",
+        "pred": "NY/NIC/000619",
+        "cer": 15.38
+      },
+      "ncb": {
+        "gt": true,
+        "pred": true,
+        "accuracy": 1
+      },
+      "gap": {
+        "gt": false,
+        "pred": true,
+        "accuracy": 0
+      },
+      "pi": {
+        "gt": true,
+        "pred": true,
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "gt": "2024-02-18",
+        "pred": "2024-02-18",
+        "cer": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "gt": "2025-02-18",
+        "pred": "2025-02-18",
+        "cer": 0.0
+      },
+      "vehicle_registration_number": {
+        "gt": "SAB8899",
+        "pred": "SAB9899",
+        "cer": 14.29
+      },
+      "place_of_accident": {
+        "gt": "Jalan Lintas",
+        "pred": "Jalan Lintas",
+        "cer": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "gt": "2024-03-30",
+        "pred": "03/02/2024",
+        "cer": 90.0
+      },
+      "time_of_accident": {
+        "gt": "04:45",
+        "pred": "04:45",
+        "cer": 0.0
+      },
+      "am_pm": {
+        "gt": "PM",
+        "pred": "PM",
+        "accuracy": 1
+      },
+      "description_of_loss": {
+        "gt": "Rear bumper damaged during congestion",
+        "pred": "rear bumper damaged during congestion",
+        "cer": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 13.9,
+      "classification_accuracy": 0.75
+    }
+  },
+  {
+    "annotation_id": "20",
+    "prediction": {
+      "insured_name": {
+        "value": "kelvin wong jun hao"
+      },
+      "correspondence_address": {
+        "value": "16 Jalan Song 435 9350 Kuching"
+      },
+      "mobile_number": {
+        "value": "6017998876"
+      },
+      "email_id": {
+        "value": "kelvin.wong@Gmail.com"
+      },
+      "policy_number": {
+        "value": "MY/NIC/00020"
+      },
+      "ncb": {
+        "value": false
+      },
+      "gap": {
+        "value": false
+      },
+      "pi": {
+        "value": false
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "value": "2024-04-12"
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "value": "2025-04-12"
+      },
+      "vehicle_registration_number": {
+        "value": "SWK1122"
+      },
+      "place_of_accident": {
+        "value": "Jalan Song"
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "value": "21/05/2024"
+      },
+      "time_of_accident": {
+        "value": "01:30"
+      },
+      "am_pm": {
+        "value": "AM"
+      },
+      "description_of_loss": {
+        "value": "Minor front damage after slow collision"
+      }
+    },
+    "comparison": {
+      "insured_name": {
+        "gt": "Kelvin Wong Jun Hao",
+        "pred": "kelvin wong jun hao",
+        "cer": 0.0
+      },
+      "correspondence_address": {
+        "gt": "16 Jalan Song 93350 Kuching",
+        "pred": "16 Jalan Song 435 9350 Kuching",
+        "cer": 14.81
+      },
+      "mobile_number": {
+        "gt": "+60179988776",
+        "pred": "6017998876",
+        "cer": 16.67
+      },
+      "email_id": {
+        "gt": "kelvin.wong@gmail.com",
+        "pred": "kelvin.wong@Gmail.com",
+        "cer": 0.0
+      },
+      "policy_number": {
+        "gt": "MY/NIC/000020",
+        "pred": "MY/NIC/00020",
+        "cer": 7.69
+      },
+      "ncb": {
+        "gt": false,
+        "pred": false,
+        "accuracy": 1
+      },
+      "gap": {
+        "gt": true,
+        "pred": false,
+        "accuracy": 0
+      },
+      "pi": {
+        "gt": false,
+        "pred": false,
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "gt": "2024-04-12",
+        "pred": "2024-04-12",
+        "cer": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "gt": "2025-04-12",
+        "pred": "2025-04-12",
+        "cer": 0.0
+      },
+      "vehicle_registration_number": {
+        "gt": "SWK1122",
+        "pred": "SWK1122",
+        "cer": 0.0
+      },
+      "place_of_accident": {
+        "gt": "Jalan Song",
+        "pred": "Jalan Song",
+        "cer": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "gt": "2024-05-21",
+        "pred": "21/05/2024",
+        "cer": 80.0
+      },
+      "time_of_accident": {
+        "gt": "01:30",
+        "pred": "01:30",
+        "cer": 0.0
+      },
+      "am_pm": {
+        "gt": "PM",
+        "pred": "AM",
+        "accuracy": 0
+      },
+      "description_of_loss": {
+        "gt": "Minor front damage after slow collision",
+        "pred": "Minor front damage after slow collision",
+        "cer": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 8.2,
+      "classification_accuracy": 0.5
+    }
+  }
+]

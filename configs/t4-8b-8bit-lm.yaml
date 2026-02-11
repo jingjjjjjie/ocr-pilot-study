@@ -1,0 +1,114 @@
+# Comprehensive example config showing all available options
+# Copy this file and modify for your needs
+
+# ===== MODEL CONFIGURATION =====
+model:
+  id: "Qwen/Qwen3-VL-8B-Instruct"  # or "Qwen/Qwen3-VL-8B-Instruct"
+  dtype: "bfloat16"                 # bfloat16, float16, float32
+  quantize: 8bit                    # null (no quantization), "4bit", or "8bit"
+  device_map: "cuda:0"              # "auto" (multi-GPU), "cuda:0", "cuda:1", etc.
+
+# ===== LORA CONFIGURATION =====
+lora:
+  enabled: true                     # Set to false for full fine-tuning
+  r: 64                              # LoRA rank (8, 16, 32, 64, etc. - higher = more trainable params)
+  alpha: 8                          # LoRA alpha scaling factor
+  dropout: 0                     # LoRA dropout rate (0.0 - 0.1)
+  target_modules:                   # Which modules to apply LoRA to
+    - "q_proj"                      # Query projection
+    - "k_proj"                      # Key projection
+    - "v_proj"                      # Value projection
+    - "o_proj"                      # Output projection
+    # You can add more: "gate_proj", "up_proj", "down_proj", etc.
+  modules_to_save: null             # Optional: list of modules to train fully
+    # Example: ["lm_head", "embed_tokens"]
+  layers_to_transform: null         # Optional: specific layer indices to apply LoRA
+    # Example: [0, 1, 2, 3, 4]  # Only first 5 layers
+  layers_pattern: null              # Optional: regex pattern for layer names
+    # Example: "model.layers.[0-9]+"
+  bias: "none"                      # "none", "all", or "lora_only"
+
+# ===== DATA CONFIGURATION =====
+data:
+  train_json: "src/dataset_v1/train/annotations.json"
+  test_json: "src/dataset_v1/test/annotations.json"
+  train_image_dir: "src/dataset_v1/train/"
+  test_image_dir: "src/dataset_v1/test/"
+
+  # Prompt can be a string or path to .txt file
+  prompt: "src/prompts/extraction_prompt_v2.txt"
+  # Or: prompt: "prompts/extraction_prompt_v2.txt"
+
+# ===== TRAINING CONFIGURATION =====
+training:
+  # Basic training parameters
+  num_train_epochs: 10              # Number of training epochs
+  per_device_train_batch_size: 1   # Batch size per GPU for training
+  per_device_eval_batch_size: 1    # Batch size per GPU for evaluation
+  gradient_accumulation_steps: 1   # Accumulate gradients over N steps (effective batch = batch_size * accum_steps)
+
+  # Optimizer settings
+  learning_rate: 1.0e-5            # Learning rate (1e-5 to 5e-5 typical for fine-tuning)
+  weight_decay: 0.0                # Weight decay (L2 regularization, 0.0 to 0.01)
+  adam_beta1: 0.9                  # Adam beta1 parameter
+  adam_beta2: 0.999                # Adam beta2 parameter
+  adam_epsilon: 1.0e-8             # Adam epsilon
+  max_grad_norm: 1.0               # Max gradient norm for clipping
+
+  # Learning rate scheduler
+  lr_scheduler_type: "cosine"      # "linear", "cosine", "cosine_with_restarts", "polynomial", "constant", "constant_with_warmup"
+  warmup_ratio: 0.0                # Warmup ratio (0.0 to 0.1, fraction of total steps)
+  warmup_steps: 0                  # Or use warmup_steps instead of ratio
+
+  # Logging
+  logging_dir: null                # Logging directory (defaults to output_dir/runs)
+  logging_strategy: "steps"        # "no", "steps", or "epoch"
+  logging_steps: 20                # Log every N steps
+  logging_first_step: 5            # Log at step N (or true/false)
+
+  # Saving checkpoints
+  save_strategy: "steps"           # "no", "steps", or "epoch"
+  save_steps: 20                   # Save checkpoint every N steps
+  save_total_limit: 5              # Keep only N most recent checkpoints
+  save_on_each_node: false         # Save on each node in distributed training
+
+  # Evaluation
+  eval_strategy: "steps"        # "no", "steps", or "epoch"
+  eval_steps: 20               # Evaluate every N steps (if evaluation_strategy="steps")
+    # Example: eval_steps: 20
+  eval_accumulation_steps: null    # Accumulate eval outputs over N steps
+
+  # Mixed precision training
+  fp16: false                      # Use FP16 mixed precision (NVIDIA GPUs)
+  bf16: false                      # Use BF16 mixed precision (A100/H100)
+  fp16_opt_level: "O1"            # FP16 optimization level
+  fp16_full_eval: false            # Use FP16 for evaluation
+  bf16_full_eval: false            # Use BF16 for evaluation
+
+  # Memory optimization
+  gradient_checkpointing: true     # Trade compute for memory (recommended for large models)
+  gradient_checkpointing_kwargs:
+    use_reentrant: false           # Use non-reentrant checkpointing
+
+  # Data loading
+  dataloader_num_workers: 0        # Number of data loading workers (0 = main process only)
+  dataloader_pin_memory: true      # Pin memory for faster GPU transfer
+
+  # Other
+  seed: 42                         # Random seed for reproducibility
+  report_to: "none"                # "none", "tensorboard", "wandb", "all"
+
+# ===== OUTPUT CONFIGURATION =====
+output_dir: "src/runs/t4-8b-8bit-lm"   # Where to save model checkpoints and logs
+
+# ===== GPU CONFIGURATION =====
+gpu: "0"                           # CUDA_VISIBLE_DEVICES (single GPU)
+  # For multiple GPUs: gpu: "0,1,2,3"
+
+# ===== SWANLAB LOGGING =====
+swanlab:
+  enabled: true                    # Set to false to disable SwanLab
+  project: "Qwen3-VL-OCR-ft"      # SwanLab project name
+  experiment_name: "t4-8b-8bit-lm" # Experiment name (should match output_dir basename)
+
+

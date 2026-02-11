@@ -1,0 +1,11 @@
+accelerate 
+datasets 
+pillow 
+sentencepiece 
+safetensors 
+peft
+torchvision
+openai
+transformers==4.57.0
+pybind11
+jiwer

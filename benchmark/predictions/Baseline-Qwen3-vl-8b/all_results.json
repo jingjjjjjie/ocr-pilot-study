@@ -1,0 +1,1462 @@
+[
+  {
+    "annotation_id": "1",
+    "field_scores": {
+      "insured_name": {
+        "type": "cer",
+        "cer_percent": 4.76
+      },
+      "correspondence_address": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "mobile_number": {
+        "type": "cer",
+        "cer_percent": 100.0
+      },
+      "email_id": {
+        "type": "cer",
+        "cer_percent": 4.76
+      },
+      "policy_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "ncb": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "gap": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "pi": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "vehicle_registration_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "place_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "type": "cer",
+        "cer_percent": 20.0
+      },
+      "time_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "am_pm": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "description_of_loss": {
+        "type": "cer",
+        "cer_percent": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 7.04,
+      "classification_accuracy": 0.75
+    }
+  },
+  {
+    "annotation_id": "2",
+    "field_scores": {
+      "insured_name": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "correspondence_address": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "mobile_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "email_id": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "policy_number": {
+        "type": "cer",
+        "cer_percent": 7.69
+      },
+      "ncb": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "gap": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "pi": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "vehicle_registration_number": {
+        "type": "cer",
+        "cer_percent": 14.29
+      },
+      "place_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "type": "cer",
+        "cer_percent": 50.0
+      },
+      "time_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "am_pm": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "description_of_loss": {
+        "type": "cer",
+        "cer_percent": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 3.61,
+      "classification_accuracy": 0.5
+    }
+  },
+  {
+    "annotation_id": "3",
+    "field_scores": {
+      "insured_name": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "correspondence_address": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "mobile_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "email_id": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "policy_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "ncb": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "gap": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "pi": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "vehicle_registration_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "place_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "type": "cer",
+        "cer_percent": 20.0
+      },
+      "time_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "am_pm": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "description_of_loss": {
+        "type": "cer",
+        "cer_percent": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 1.01,
+      "classification_accuracy": 1.0
+    }
+  },
+  {
+    "annotation_id": "4",
+    "field_scores": {
+      "insured_name": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "correspondence_address": {
+        "type": "cer",
+        "cer_percent": 2.56
+      },
+      "mobile_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "email_id": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "policy_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "ncb": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "gap": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "pi": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "vehicle_registration_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "place_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "time_of_accident": {
+        "type": "cer",
+        "cer_percent": 20.0
+      },
+      "am_pm": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "description_of_loss": {
+        "type": "cer",
+        "cer_percent": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 1.03,
+      "classification_accuracy": 0.5
+    }
+  },
+  {
+    "annotation_id": "5",
+    "field_scores": {
+      "insured_name": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "correspondence_address": {
+        "type": "cer",
+        "cer_percent": 2.56
+      },
+      "mobile_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "email_id": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "policy_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "ncb": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "gap": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "pi": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "vehicle_registration_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "place_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "time_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "am_pm": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "description_of_loss": {
+        "type": "cer",
+        "cer_percent": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 0.52,
+      "classification_accuracy": 0.75
+    }
+  },
+  {
+    "annotation_id": "6",
+    "field_scores": {
+      "insured_name": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "correspondence_address": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "mobile_number": {
+        "type": "cer",
+        "cer_percent": 10.0
+      },
+      "email_id": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "policy_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "ncb": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "gap": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "pi": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "vehicle_registration_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "place_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "type": "cer",
+        "cer_percent": 10.0
+      },
+      "time_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "am_pm": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "description_of_loss": {
+        "type": "cer",
+        "cer_percent": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 1.1,
+      "classification_accuracy": 0.75
+    }
+  },
+  {
+    "annotation_id": "7",
+    "field_scores": {
+      "insured_name": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "correspondence_address": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "mobile_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "email_id": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "policy_number": {
+        "type": "cer",
+        "cer_percent": 7.69
+      },
+      "ncb": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "gap": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "pi": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "vehicle_registration_number": {
+        "type": "cer",
+        "cer_percent": 14.29
+      },
+      "place_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "time_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "am_pm": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "description_of_loss": {
+        "type": "cer",
+        "cer_percent": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 1.12,
+      "classification_accuracy": 0.25
+    }
+  },
+  {
+    "annotation_id": "8",
+    "field_scores": {
+      "insured_name": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "correspondence_address": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "mobile_number": {
+        "type": "cer",
+        "cer_percent": 10.0
+      },
+      "email_id": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "policy_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "ncb": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "gap": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "pi": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "vehicle_registration_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "place_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "type": "cer",
+        "cer_percent": 20.0
+      },
+      "time_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "am_pm": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "description_of_loss": {
+        "type": "cer",
+        "cer_percent": 20.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 5.05,
+      "classification_accuracy": 0.5
+    }
+  },
+  {
+    "annotation_id": "9",
+    "field_scores": {
+      "insured_name": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "correspondence_address": {
+        "type": "cer",
+        "cer_percent": 2.78
+      },
+      "mobile_number": {
+        "type": "cer",
+        "cer_percent": 16.67
+      },
+      "email_id": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "policy_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "ncb": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "gap": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "pi": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "vehicle_registration_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "place_of_accident": {
+        "type": "cer",
+        "cer_percent": 5.88
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "type": "cer",
+        "cer_percent": 20.0
+      },
+      "time_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "am_pm": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "description_of_loss": {
+        "type": "cer",
+        "cer_percent": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 3.12,
+      "classification_accuracy": 0.75
+    }
+  },
+  {
+    "annotation_id": "10",
+    "field_scores": {
+      "insured_name": {
+        "type": "cer",
+        "cer_percent": 31.25
+      },
+      "correspondence_address": {
+        "type": "cer",
+        "cer_percent": 23.08
+      },
+      "mobile_number": {
+        "type": "cer",
+        "cer_percent": 8.33
+      },
+      "email_id": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "policy_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "ncb": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "gap": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "pi": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "vehicle_registration_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "place_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "type": "cer",
+        "cer_percent": 10.0
+      },
+      "time_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "am_pm": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "description_of_loss": {
+        "type": "cer",
+        "cer_percent": 2.7
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 7.65,
+      "classification_accuracy": 0.25
+    }
+  },
+  {
+    "annotation_id": "11",
+    "field_scores": {
+      "insured_name": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "correspondence_address": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "mobile_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "email_id": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "policy_number": {
+        "type": "cer",
+        "cer_percent": 7.69
+      },
+      "ncb": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "gap": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "pi": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "vehicle_registration_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "place_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "type": "cer",
+        "cer_percent": 10.0
+      },
+      "time_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "am_pm": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "description_of_loss": {
+        "type": "cer",
+        "cer_percent": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 1.04,
+      "classification_accuracy": 0.75
+    }
+  },
+  {
+    "annotation_id": "12",
+    "field_scores": {
+      "insured_name": {
+        "type": "cer",
+        "cer_percent": 7.14
+      },
+      "correspondence_address": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "mobile_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "email_id": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "policy_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "ncb": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "gap": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "pi": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "vehicle_registration_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "place_of_accident": {
+        "type": "cer",
+        "cer_percent": 9.09
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "type": "cer",
+        "cer_percent": 10.0
+      },
+      "time_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "am_pm": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "description_of_loss": {
+        "type": "cer",
+        "cer_percent": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 1.65,
+      "classification_accuracy": 0.25
+    }
+  },
+  {
+    "annotation_id": "13",
+    "field_scores": {
+      "insured_name": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "correspondence_address": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "mobile_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "email_id": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "policy_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "ncb": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "gap": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "pi": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "vehicle_registration_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "place_of_accident": {
+        "type": "cer",
+        "cer_percent": 10.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "time_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "am_pm": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "description_of_loss": {
+        "type": "cer",
+        "cer_percent": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 0.56,
+      "classification_accuracy": 1.0
+    }
+  },
+  {
+    "annotation_id": "14",
+    "field_scores": {
+      "insured_name": {
+        "type": "cer",
+        "cer_percent": 4.76
+      },
+      "correspondence_address": {
+        "type": "cer",
+        "cer_percent": 9.68
+      },
+      "mobile_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "email_id": {
+        "type": "cer",
+        "cer_percent": 4.55
+      },
+      "policy_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "ncb": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "gap": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "pi": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "vehicle_registration_number": {
+        "type": "cer",
+        "cer_percent": 14.29
+      },
+      "place_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "type": "cer",
+        "cer_percent": 10.0
+      },
+      "time_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "am_pm": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "description_of_loss": {
+        "type": "cer",
+        "cer_percent": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 3.74,
+      "classification_accuracy": 0.25
+    }
+  },
+  {
+    "annotation_id": "15",
+    "field_scores": {
+      "insured_name": {
+        "type": "cer",
+        "cer_percent": 9.09
+      },
+      "correspondence_address": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "mobile_number": {
+        "type": "cer",
+        "cer_percent": 10.0
+      },
+      "email_id": {
+        "type": "cer",
+        "cer_percent": 4.76
+      },
+      "policy_number": {
+        "type": "cer",
+        "cer_percent": 15.38
+      },
+      "ncb": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "gap": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "pi": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "vehicle_registration_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "place_of_accident": {
+        "type": "cer",
+        "cer_percent": 18.75
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "type": "cer",
+        "cer_percent": 20.0
+      },
+      "time_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "am_pm": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "description_of_loss": {
+        "type": "cer",
+        "cer_percent": 7.89
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 7.39,
+      "classification_accuracy": 1.0
+    }
+  },
+  {
+    "annotation_id": "16",
+    "field_scores": {
+      "insured_name": {
+        "type": "cer",
+        "cer_percent": 5.26
+      },
+      "correspondence_address": {
+        "type": "cer",
+        "cer_percent": 9.09
+      },
+      "mobile_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "email_id": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "policy_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "ncb": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "gap": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "pi": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "vehicle_registration_number": {
+        "type": "cer",
+        "cer_percent": 14.29
+      },
+      "place_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "time_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "am_pm": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "description_of_loss": {
+        "type": "cer",
+        "cer_percent": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 2.7,
+      "classification_accuracy": 0.5
+    }
+  },
+  {
+    "annotation_id": "17",
+    "field_scores": {
+      "insured_name": {
+        "type": "cer",
+        "cer_percent": 7.14
+      },
+      "correspondence_address": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "mobile_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "email_id": {
+        "type": "cer",
+        "cer_percent": 4.17
+      },
+      "policy_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "ncb": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "gap": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "pi": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "type": "cer",
+        "cer_percent": 10.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "type": "cer",
+        "cer_percent": 10.0
+      },
+      "vehicle_registration_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "place_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "time_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "am_pm": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "description_of_loss": {
+        "type": "cer",
+        "cer_percent": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 2.07,
+      "classification_accuracy": 1.0
+    }
+  },
+  {
+    "annotation_id": "18",
+    "field_scores": {
+      "insured_name": {
+        "type": "cer",
+        "cer_percent": 6.25
+      },
+      "correspondence_address": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "mobile_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "email_id": {
+        "type": "cer",
+        "cer_percent": 4.76
+      },
+      "policy_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "ncb": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "gap": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "pi": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "vehicle_registration_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "place_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "type": "cer",
+        "cer_percent": 30.0
+      },
+      "time_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "am_pm": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "description_of_loss": {
+        "type": "cer",
+        "cer_percent": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 3.01,
+      "classification_accuracy": 0.5
+    }
+  },
+  {
+    "annotation_id": "19",
+    "field_scores": {
+      "insured_name": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "correspondence_address": {
+        "type": "cer",
+        "cer_percent": 36.36
+      },
+      "mobile_number": {
+        "type": "cer",
+        "cer_percent": 10.0
+      },
+      "email_id": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "policy_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "ncb": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "gap": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "pi": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "vehicle_registration_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "place_of_accident": {
+        "type": "cer",
+        "cer_percent": 50.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "time_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "am_pm": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "description_of_loss": {
+        "type": "cer",
+        "cer_percent": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 10.16,
+      "classification_accuracy": 0.75
+    }
+  },
+  {
+    "annotation_id": "20",
+    "field_scores": {
+      "insured_name": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "correspondence_address": {
+        "type": "cer",
+        "cer_percent": 18.52
+      },
+      "mobile_number": {
+        "type": "cer",
+        "cer_percent": 8.33
+      },
+      "email_id": {
+        "type": "cer",
+        "cer_percent": 9.52
+      },
+      "policy_number": {
+        "type": "cer",
+        "cer_percent": 7.69
+      },
+      "ncb": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "gap": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "pi": {
+        "type": "classification",
+        "accuracy": 1
+      },
+      "period_of_insurance(yyyy-mm-dd)_from": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "period_of_insurance(yyyy-mm-dd)_to": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "vehicle_registration_number": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "place_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "date_of_accident(yyyy-mm-dd)": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "time_of_accident": {
+        "type": "cer",
+        "cer_percent": 0.0
+      },
+      "am_pm": {
+        "type": "classification",
+        "accuracy": 0
+      },
+      "description_of_loss": {
+        "type": "cer",
+        "cer_percent": 0.0
+      }
+    },
+    "overall_scores": {
+      "overall_cer_percent": 4.92,
+      "classification_accuracy": 0.75
+    }
+  }
+]
